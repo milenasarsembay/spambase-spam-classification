@@ -1,0 +1,9 @@
+features,model,train_f1,val_f1,val_sd,params
+All 57,Logistic Regression,0.9137,0.9003,0.0036,"{""m__C"": 10}"
+All 57,Logistic Regression + log1p,0.9313,0.9212,0.0127,"{""m__C"": 1}"
+All 57,Random Forest,0.9945,0.9344,0.0192,"{""max_depth"": 20, ""min_samples_leaf"": 1}"
+All 57,Gradient Boosting,0.9992,0.9444,0.0111,"{""learning_rate"": 0.05, ""max_depth"": null, ""max_iter"": 400}"
+Without george/650,Logistic Regression,0.9,0.8847,0.0043,"{""m__C"": 100}"
+Without george/650,Logistic Regression + log1p,0.9246,0.916,0.0157,"{""m__C"": 1}"
+Without george/650,Random Forest,0.9993,0.9317,0.0168,"{""max_depth"": null, ""min_samples_leaf"": 1}"
+Without george/650,Gradient Boosting,0.9992,0.9387,0.0131,"{""learning_rate"": 0.05, ""max_depth"": null, ""max_iter"": 400}"

@@ -1,0 +1,86 @@
+{
+ "rows": 4601,
+ "spam": 1813,
+ "duplicates": 391,
+ "train": 3680,
+ "test": 921,
+ "test_spam": 363,
+ "missing": 0,
+ "corr_pairs_gt_0.7": 8,
+ "corr_top": [
+  [
+   "word_freq_857",
+   "word_freq_415",
+   1.0
+  ],
+  [
+   "word_freq_857",
+   "word_freq_direct",
+   0.89
+  ],
+  [
+   "word_freq_415",
+   "word_freq_direct",
+   0.89
+  ]
+ ],
+ "skew_gt_5": 52,
+ "cap_total_median": 97.0,
+ "cap_total_max": 15841.0,
+ "cap_total_p99": 3034.4700000000003,
+ "cap_median_spam_vs_legit": [
+  195.0,
+  55.0
+ ],
+ "mcnemar_rf_vs_lr": [
+  75,
+  9,
+  4.308584029113881e-14
+ ],
+ "mcnemar_rf_vs_lrlog": [
+  26,
+  12,
+  0.03355243967962451
+ ],
+ "mcnemar_rf_vs_gb": [
+  12,
+  18,
+  0.36159460805356514
+ ],
+ "f1_bootstrap_ci": {
+  "Logistic Regression": [
+   0.8172920322130742,
+   0.8735970158269905
+  ],
+  "Logistic Regression + log1p": [
+   0.8918481012658228,
+   0.934247553816047
+  ],
+  "Random Forest": [
+   0.9131797847057178,
+   0.95049569410066
+  ],
+  "Gradient Boosting": [
+   0.9246669021471539,
+   0.9590529646413131
+  ]
+ },
+ "threshold": {
+  "default 0.50": {
+   "threshold": 0.5,
+   "FP": 11,
+   "FN": 36,
+   "precision": 0.9674556213017751,
+   "recall": 0.9008264462809917,
+   "f1": 0.9329529243937232
+  },
+  "tuned 0.71": {
+   "threshold": 0.71,
+   "FP": 5,
+   "FN": 73,
+   "precision": 0.9830508474576272,
+   "recall": 0.7988980716253443,
+   "f1": 0.8814589665653495
+  }
+ }
+}
